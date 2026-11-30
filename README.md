@@ -49,6 +49,7 @@ All questions that are done on Leetcode
 | [0704-binary-search](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Easy/0704-binary-search/) | Easy |
 | [0733-flood-fill](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Easy/0733-flood-fill/) | Easy |
 | [0739-daily-temperatures](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0739-daily-temperatures/) | Medium |
+| [0740-delete-and-earn](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0740-delete-and-earn/) | Medium |
 | [0811-subdomain-visit-count](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0811-subdomain-visit-count/) | Medium |
 | [0875-koko-eating-bananas](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0875-koko-eating-bananas/) | Medium |
 | [0950-reveal-cards-in-increasing-order](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0950-reveal-cards-in-increasing-order/) | Medium |
@@ -245,6 +246,7 @@ All questions that are done on Leetcode
 | [0523-continuous-subarray-sum](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0523-continuous-subarray-sum/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0560-subarray-sum-equals-k/) | Medium |
 | [0621-task-scheduler](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0621-task-scheduler/) | Medium |
+| [0740-delete-and-earn](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0740-delete-and-earn/) | Medium |
 | [0811-subdomain-visit-count](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0811-subdomain-visit-count/) | Medium |
 | [1396-design-underground-system](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/1396-design-underground-system/) | Medium |
 ## Bucket Sort
@@ -328,6 +330,7 @@ All questions that are done on Leetcode
 | [0213-house-robber-ii](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0213-house-robber-ii/) | Medium |
 | [0509-fibonacci-number](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Easy/0509-fibonacci-number/) | Easy |
 | [0542-01-matrix](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0542-01-matrix/) | Medium |
+| [0740-delete-and-earn](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0740-delete-and-earn/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
