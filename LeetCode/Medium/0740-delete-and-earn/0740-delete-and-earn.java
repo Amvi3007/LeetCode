@@ -1,22 +1,24 @@
 class Solution {
     public int deleteAndEarn(int[] nums) {
         int max = 0;
-        for(int num : nums){
-            max = Math.max(max,num);
+        for(int i = 0;i<nums.length;i++){
+            max = Math.max(max,nums[i]);
         }
-        int points[] = new int[max+1];
-        for(int num : nums){
-            points[num]+=num;
+
+        int[] points = new int[max+1];
+        for(int num:nums){
+            points[num]+=num; 
         }
-        int prev2 = 0;
-        int prev1 = 0;
-        for(int i = 0;i<=max;i++){
-            int pick = points[i]+prev2;
-            int skip = prev1;
+
+        int prev1 = points[0];
+        int prev2 = Math.max(points[0],points[1]);
+        for(int i = 2;i<points.length;i++){
+            int pick = points[i]+prev1;
+            int skip = prev2;
             int cur = Math.max(pick,skip);
-            prev2 = prev1;
-            prev1 = cur;
+            prev1 = prev2;
+            prev2 = cur;
         }
-        return prev1;
+        return prev2;
     }
 }
