@@ -2,16 +2,14 @@ class Solution {
     public int rob(int[] nums) {
         int n = nums.length;
         if(n == 1)return nums[0];
-        int prev2 = nums[0];
-        int prev1= Math.max(nums[0],nums[1]);
-        int cur;
+        int[] dp = new int[n+1];
+        dp[0] = nums[0];
+        dp[1] = Math.max(nums[0],nums[1]);
         for(int i = 2;i<n;i++){
-            int pick = prev2 + nums[i];
-            int skip = prev1;
-            cur = Math.max(pick,skip);
-            prev2 = prev1;
-            prev1 = cur;
+            int pick = nums[i]+dp[i-2];
+            int skip = dp[i-1];
+            dp[i] = Math.max(pick,skip);
         }
-        return prev1;
+        return dp[n-1];
     }
 }
