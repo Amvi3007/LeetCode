@@ -1,55 +1,31 @@
-
 class Solution {
     public List<Integer> findAnagrams(String s, String p) {
-
-        List<Integer> ans = new ArrayList<>();
-
-        int m = s.length();
-        int n = p.length();
-
-        if (m < n) return ans;
-
-        int[] freq = new int[26];
-
-        // Frequency of characters required from p
-        for (int i = 0; i < n; i++) {
-            freq[p.charAt(i) - 'a']++;
+        List<Integer> list = new ArrayList<>();
+        if(s.length()<p.length())return list;
+        HashMap<Character,Integer> map = new HashMap<>();
+        for(int i = 0;i<p.length();i++){
+            map.put(p.charAt(i),map.getOrDefault(p.charAt(i),0)+1);
         }
 
-        int left = 0;
-        int needed = n;
-
-        for (int right = 0; right < m; right++) {
-
-            // Add current character
-            char ch = s.charAt(right);
-
-            if (freq[ch - 'a'] > 0) {
-                needed--;
+        int k = p.length();
+        HashMap<Character,Integer> map2 = new HashMap<>();
+        for(int i = 0;i<k;i++){
+            map2.put(s.charAt(i),map2.getOrDefault(s.charAt(i),0)+1);
+        }
+        if(map.equals(map2)){
+            list.add(0);
+        }
+    
+        for(int i = k;i<s.length();i++){
+            map2.put(s.charAt(i-k),map2.getOrDefault(s.charAt(i-k),0)-1);
+            if(map2.get(s.charAt(i-k)) == 0){
+                map2.remove(s.charAt(i-k));
             }
-
-            freq[ch - 'a']--;
-
-            // Maintain fixed window size
-            if (right - left + 1 > n) {
-
-                char removed = s.charAt(left);
-
-                freq[removed - 'a']++;
-
-                if (freq[removed - 'a'] > 0) {
-                    needed++;
-                }
-
-                left++;
-            }
-
-            // Full window and all required characters matched
-            if (right - left + 1 == n && needed == 0) {
-                ans.add(left);
+            map2.put(s.charAt(i),map2.getOrDefault(s.charAt(i),0)+1);
+            if(map.equals(map2)){
+                list.add(i-k+1);
             }
         }
-
-        return ans;
+        return list;
     }
 }
