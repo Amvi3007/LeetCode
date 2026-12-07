@@ -39,6 +39,7 @@ All questions that are done on Leetcode
 | [0238-product-of-array-except-self](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0238-product-of-array-except-self/) | Medium |
 | [0287-find-the-duplicate-number](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0287-find-the-duplicate-number/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0300-longest-increasing-subsequence/) | Medium |
+| [0322-coin-change](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0322-coin-change/) | Medium |
 | [0347-top-k-frequent-elements](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0347-top-k-frequent-elements/) | Medium |
 | [0454-4sum-ii](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0454-4sum-ii/) | Medium |
 | [0496-next-greater-element-i](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Easy/0496-next-greater-element-i/) | Easy |
@@ -338,6 +339,7 @@ All questions that are done on Leetcode
 | [0198-house-robber](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0213-house-robber-ii/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0300-longest-increasing-subsequence/) | Medium |
+| [0322-coin-change](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0322-coin-change/) | Medium |
 | [0509-fibonacci-number](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Easy/0509-fibonacci-number/) | Easy |
 | [0542-01-matrix](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0542-01-matrix/) | Medium |
 | [0740-delete-and-earn](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0740-delete-and-earn/) | Medium |
@@ -426,6 +428,7 @@ All questions that are done on Leetcode
 | [0104-maximum-depth-of-binary-tree](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Easy/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0200-number-of-islands](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0200-number-of-islands/) | Medium |
 | [0226-invert-binary-tree](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Easy/0226-invert-binary-tree/) | Easy |
+| [0322-coin-change](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0322-coin-change/) | Medium |
 | [0542-01-matrix](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0542-01-matrix/) | Medium |
 | [0547-number-of-provinces](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0547-number-of-provinces/) | Medium |
 | [0733-flood-fill](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Easy/0733-flood-fill/) | Easy |
@@ -469,4 +472,12 @@ All questions that are done on Leetcode
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0300-longest-increasing-subsequence/) | Medium |
+## Knapsack Problem
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0322-coin-change](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0322-coin-change/) | Medium |
+## Complete Knapsack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0322-coin-change](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0322-coin-change/) | Medium |
 <!---LeetCode Topics End-->
