@@ -1,33 +1,32 @@
 class Solution {
     public String decodeString(String s) {
-        Stack<Integer> cStack = new Stack<>();
-        Stack<String> sStack = new Stack<>();
-        int cNumber = 0;
-        String cString = "";
-
-        for(Character ch : s.toCharArray()){
-            if(Character.isDigit(ch)){
-                cNumber = cNumber*10  + (ch - '0');
-            }else if(ch == '['){
-                cStack.push(cNumber);
-                sStack.push(cString);
-                cNumber = 0;
-                cString = "";
-            }else if(ch == ']'){
-                int c = cStack.pop();
-                String pString = sStack.pop();
-                StringBuilder temp = new StringBuilder();
-                for(int i =0;i<c;i++){
-                    temp.append(cString);
-                }
-
-                cString = pString + temp.toString();
+        Stack<String> st = new Stack();
+        for(int i = 0;i<s.length();i++){
+            if(s.charAt(i)!=']'){
+                st.push(String.valueOf(s.charAt(i)));
             }
             else{
-                cString+=ch;
+                StringBuilder sb = new StringBuilder();
+                while(!st.peek().equals("[")){
+                    sb.insert(0,st.pop());
+                }
+                StringBuilder Group = new StringBuilder();
+                st.pop();
+                while(!st.isEmpty() && Character.isDigit(st.peek().charAt(0))){
+                    Group.insert(0,st.pop());
+                }
+                int n = Integer.parseInt(Group.toString());
+                StringBuilder rev = new StringBuilder();
+                for(int j = 0;j<n;j++){
+                    rev.append(sb);
+                }
+                st.push(rev.toString());
             }
         }
-
-        return cString;
+        StringBuilder ans = new StringBuilder();
+            while(!st.isEmpty()){
+                ans.insert(0,st.pop());
+            }
+        return ans.toString();
     }
 }
