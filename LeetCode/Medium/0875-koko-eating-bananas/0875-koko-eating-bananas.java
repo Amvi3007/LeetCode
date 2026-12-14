@@ -1,35 +1,36 @@
 class Solution {
     public int minEatingSpeed(int[] piles, int h) {
-        int max = Integer.MIN_VALUE;
-        for(int i =0;i<piles.length;i++){
-            if(piles[i]>max){
+        int max = 0;
+        for(int i = 0;i<piles.length;i++){
+            if(max<piles[i]){
                 max = piles[i];
             }
         }
 
         int low = 1;
         int high = max;
-
-        while(low<high){
-            int mid = low + (high-low)/2;
-            int count = 0;
-            for(int i =0;i<piles.length;i++){
-                if(piles[i]%mid == 0){
-                    count+=piles[i]/mid;
-                }else{
-                    count+=piles[i]/mid;
-                    count++;
-                }
-            }
-            if(count <= h ){
-                high = mid;
+        int ans = 0;
+        while(low<=high){
+            int mid = low + (high - low)/2;
+            if(cando(mid,piles,h)){
+                ans = mid;
+                high = mid-1;
             }else{
-                low = mid + 1;
+                low = mid+1;
             }
-        } 
-
-        return low;
+        }
+        return ans;
     }
 
-
+    public boolean cando(int time,int[] piles,int h){
+        double hours = 0;
+        for(int x : piles){
+            if(x%time==0){
+                hours+=(x/time);
+            }else{
+                hours+=(x/time)+1;
+            }
+        }
+        return hours<=h;
+    }
 }
