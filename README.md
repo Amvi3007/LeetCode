@@ -49,6 +49,7 @@ All questions that are done on Leetcode
 | [0496-next-greater-element-i](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Easy/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0503-next-greater-element-ii/) | Medium |
 | [0523-continuous-subarray-sum](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0523-continuous-subarray-sum/) | Medium |
+| [0525-contiguous-array](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0525-contiguous-array/) | Medium |
 | [0542-01-matrix](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0542-01-matrix/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0560-subarray-sum-equals-k/) | Medium |
 | [0621-task-scheduler](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0621-task-scheduler/) | Medium |
@@ -269,6 +270,7 @@ All questions that are done on Leetcode
 | [0454-4sum-ii](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0454-4sum-ii/) | Medium |
 | [0496-next-greater-element-i](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Easy/0496-next-greater-element-i/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0523-continuous-subarray-sum/) | Medium |
+| [0525-contiguous-array](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0560-subarray-sum-equals-k/) | Medium |
 | [0621-task-scheduler](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0621-task-scheduler/) | Medium |
 | [0740-delete-and-earn](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0740-delete-and-earn/) | Medium |
@@ -443,6 +445,7 @@ All questions that are done on Leetcode
 | [0238-product-of-array-except-self](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0238-product-of-array-except-self/) | Medium |
 | [0303-range-sum-query-immutable](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Easy/0303-range-sum-query-immutable/) | Easy |
 | [0523-continuous-subarray-sum](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0523-continuous-subarray-sum/) | Medium |
+| [0525-contiguous-array](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0525-contiguous-array/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0560-subarray-sum-equals-k/) | Medium |
 | [0930-binary-subarrays-with-sum](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/0930-binary-subarrays-with-sum/) | Medium |
 | [1004-max-consecutive-ones-iii](https://github.com/Amvi3007/LeetCode/tree/main/LeetCode/Medium/1004-max-consecutive-ones-iii/) | Medium |
